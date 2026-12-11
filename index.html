@@ -41,7 +41,7 @@
       <section id="about" class="page" data-title="Introduction">
         <div class="container">
           <p class="eyebrow">A little about me</p>
-          <header class="major"><h1>Hi, I’m Pratik, a human who wants to know what I don't</h1><p>Welcome to my cozy corner of projects and tinkering </p></header>
+          <header class="major"><h2>Hi, I’m Pratik, a human who wants to know what he doesn't</h2><p>And welcome to my cozy corner of projects and tinkering </p></header>
           <div class="intro-copy">
            
           </div>
@@ -50,7 +50,7 @@
             <img src="assets/images/internals_real.webp" width="1200" height="900" alt="The wiring, ESP32 board and rechargeable battery inside my wireless sensor prototype">
             <figcaption>Inside the wireless sensor prototype I built at Midwest Flying Machines.</figcaption>
           </figure>
-          <div class="about-note"><h2>From an idea to a working prototype</h2><p>This is a collection of things I’ve built, simulated, and tested. Each project includes a few images and a short account of the work and what I learned.</p></div>
+          <div class="about-note"><p>This is a collection of things I’ve built, simulated, and explored. Each project includes a few images and a short account of the work and what I learned.</p></div>
         </div>
       </section>
 
@@ -72,12 +72,12 @@
         <div class="container">
           <a href="#projects" class="back-link">All projects</a>
           <p class="eyebrow">Personal project · April–August 2026</p>
-          <header class="major"><h1>Self-Balancing Robot</h1><p>Keeping a two-wheel robot upright.</p></header>
+          <header class="major"><h1>Self-Balancing Robot</h1></header>
           <p>I built a two-wheel robot using an Arduino Uno and an MPU-6050 inertial measurement unit. A complementary filter combines the sensor readings to estimate the robot’s tilt in real time, and a PID controller adjusts the motors to keep it balanced.</p>
-          <figure><a href="assets/images/jadoo_robot.webp" target="_blank" rel="noopener"><img src="assets/images/jadoo_robot.webp" alt="Front view of the robot, showing the blue chassis, electronics and two wheels" width="1200" height="900" loading="lazy"></a><figcaption>The robot with its 3D-printed chassis and onboard electronics.</figcaption></figure>
+          <figure><a href="assets/images/jadoo_robot.webp" target="_blank" rel="noopener"><img src="assets/images/jadoo_robot.webp" alt="Front view of the robot, showing the blue chassis, electronics and two wheels" width="1200" height="900" loading="lazy"></a><figcaption>Front view of the robot, I call it Jadoo</figcaption></figcaption></figure>
           <h2>Building and tuning</h2>
           <p>I designed and 3D-printed the chassis and electronics housing in Fusion 360. To make tuning easier, I developed a Bluetooth interface in Python with Bleak so that I could change the PID gains wirelessly.</p>
-          <figure class="portrait-figure"><a href="assets/images/mukesh.webp" target="_blank" rel="noopener"><img src="assets/images/mukesh.webp" alt="Another robot build showing the mounted electronics and yellow wheels" width="900" height="1200" loading="lazy"></a><figcaption>The early cardboard-frame prototype.</figcaption></figure>
+          <figure class="portrait-figure"><a href="assets/images/mukesh.webp" target="_blank" rel="noopener"><img src="assets/images/mukesh.webp" alt="Another robot build showing the mounted electronics and yellow wheels" width="900" height="1200" loading="lazy"></a><figcaption>The early cardboard prototype, I called it Mukesh.</figcaption></figure>
           <p class="tools-used">Arduino Uno · MPU-6050 · PID · Python / Bleak · Fusion 360 · 3D printing</p>
           <a class="text-link" href="#projects">Back to projects</a>
         </div>
@@ -87,15 +87,15 @@
         <div class="container">
           <a href="#projects" class="back-link">All projects</a>
           <p class="eyebrow">Personal project · November 2025–January 2026</p>
-          <header class="major"><h1>Inverted Pendulum on a Cart</h1><p>Balancing the pendulum is only part of the problem.</p></header>
+          <header class="major"><h1>Inverted Pendulum on a Cart</h1><p>A project that sparked my interest on control systems</p></header>
           <p>I modeled an inverted pendulum on a cart in MATLAB using a state-space model. I then implemented an angle-feedback PID controller to stabilize the pendulum near its upright position and compared the response with the uncontrolled system.</p>
-          <figure><a href="assets/images/pendulum-diagram.webp" target="_blank" rel="noopener"><img src="assets/images/pendulum-diagram.webp" alt="Cart-and-pendulum model with horizontal force, cart displacement and pendulum angle labeled" width="1200" height="800" loading="lazy"></a><figcaption>The cart-and-pendulum model from my project report.</figcaption></figure>
+          <figure><a href="assets/images/pendulum-diagram.webp" target="_blank" rel="noopener"><img src="assets/images/pendulum-diagram.webp" alt="Cart-and-pendulum model with horizontal force, cart displacement and pendulum angle labeled" width="1200" height="800" loading="lazy"></a><figcaption>The cart-and-pendulum model from matlab's plot.</figcaption></figure>
           <h2>What the simulation showed</h2>
-          <p>The controller brought the pendulum angle back toward upright, but the cart continued to drift. Regulating angular error alone did not regulate the cart’s position. This was a useful demonstration of the limits of a single-loop PID controller in an underactuated system.</p>
+          <p>The controller brought the pendulum angle back toward upright, but the cart continued to drift. I learned that regulating angular error alone did not regulate the cart’s position. This was a useful demonstration of the limits of a single-loop PID controller an unstable and underactuated system.</p>
           <figure><a href="assets/images/pendulum-response.webp" target="_blank" rel="noopener"><img src="assets/images/pendulum-response.webp" alt="MATLAB plot showing pendulum angle settling toward the upright position under PID control" width="1200" height="900" loading="lazy"></a><figcaption>The pendulum angle settles toward upright under PID control.</figcaption></figure>
           <figure><a href="assets/images/pendulum-cart.webp" target="_blank" rel="noopener"><img src="assets/images/pendulum-cart.webp" alt="MATLAB plot showing continued cart displacement despite the pendulum balancing" width="1200" height="900" loading="lazy"></a><figcaption>The cart continues to drift because its position is not regulated.</figcaption></figure>
           <p class="tools-used">MATLAB · State-space modeling · PID control</p>
-          <div class="page-actions"><a href="assets/documents/inverted-pendulum-report.pdf" class="button" target="_blank" rel="noopener">Read the project report</a><a class="text-link" href="#projects">Back to projects</a></div>
+          <div class="page-actions"><a class="text-link" href="#projects">Back to projects</a></div>
         </div>
       </section>
 
@@ -103,14 +103,19 @@
         <div class="container">
           <a href="#projects" class="back-link">All projects</a>
           <p class="eyebrow">Midwest Flying Machines · May–June 2026</p>
-          <header class="major"><h1>Wireless Sensor Telemetry</h1><p>From a CAD enclosure to a working sensor link.</p></header>
-          <p>During my engineering internship at Midwest Flying Machines, I built an ESP32-based Bluetooth Low Energy telemetry system for experimental-aircraft sensor testing. The prototype used rechargeable transmitter and receiver modules.</p>
+          <header class="major"><h1>Wireless Sensor Telemetry</h1></header>
+          <p>During my engineering internship at Midwest Flying Machines, I built an ESP32-based Bluetooth Low Energy telemetry system for experimental-aircraft sensor testing. The prototype used rechargeable transmitter and receiver modules </p>
           <div class="image-pair"><figure><a href="assets/images/receiver_cad.webp" target="_blank" rel="noopener"><img src="assets/images/receiver_cad.webp" alt="Fusion 360 receiver enclosure with three buttons and an OLED display" width="1000" height="800" loading="lazy"></a><figcaption>Receiver enclosure in Fusion 360.</figcaption></figure><figure><a href="assets/images/sender_cad.webp" target="_blank" rel="noopener"><img src="assets/images/sender_cad.webp" alt="Fusion 360 transmitter enclosure with a ventilated top" width="1000" height="800" loading="lazy"></a><figcaption>Transmitter enclosure in Fusion 360.</figcaption></figure></div>
           <h2>Designing the hardware</h2>
-          <p>I designed the enclosures in Fusion 360. The handheld receiver includes an OLED display and control buttons for adjusting sensor-specific scaling factors. The transmitter houses the sensor electronics and sends measurements over BLE.</p>
+          <p>I designed the enclosures in Fusion 360. The handheld receiver includes an OLED display and control buttons for adjusting sensor-specific scaling factors. The transmitter houses the sensor electronics and it is responsible to send measurements over BLE.</p>
           <figure><a href="assets/images/internals_real.webp" target="_blank" rel="noopener"><img src="assets/images/internals_real.webp" alt="Open enclosure showing the ESP32, rechargeable battery, connectors and internal wiring" width="1200" height="900" loading="lazy"></a><figcaption>The assembled electronics inside the enclosure.</figcaption></figure>
           <h2>Testing the prototype</h2>
-          <p>I bench-tested the system using temperature and humidity transducers. During those tests, BLE communication remained continuous, with no observed connection loss or device shutdown.</p>
+         <ul>
+          <li>Operating Duration: More than 7 hours of continuous operation.</li>
+          <li>Communication Range: Verified at 8 meters with intervening walls.</li>
+          <li>Data Transmission Rate: Approximately 1 Hz.</li>
+          <li>Communication Stability: No observed connection loss or system shutdown during testing.</li>
+          </ul>
           <div class="image-pair"><figure><a href="assets/images/receiver_side.webp" target="_blank" rel="noopener"><img src="assets/images/receiver_side.webp" alt="Printed receiver enclosure with a power switch and charging port" width="1000" height="800" loading="lazy"></a><figcaption>The printed receiver enclosure.</figcaption></figure><figure><a href="assets/images/sender_module.webp" target="_blank" rel="noopener"><img src="assets/images/sender_module.webp" alt="Assembled transmitter with an external temperature and humidity sensor" width="1000" height="800" loading="lazy"></a><figcaption>The transmitter and test sensor.</figcaption></figure></div>
           <p class="tools-used">ESP32 · Bluetooth Low Energy · Fusion 360 · 3D printing · Sensor testing</p>
           <a class="text-link" href="#projects">Back to projects</a>
@@ -121,15 +126,15 @@
         <div class="container">
           <a href="#projects" class="back-link">All projects</a>
           <p class="eyebrow">USM Radiation Physics Laboratory · Fall 2026</p>
-          <header class="major"><h1>Flow &amp; Humidity Measurement</h1><p>Calibrating instruments and collecting experimental data.</p></header>
+          <header class="major"><h1>Flow &amp; Humidity Measurement</h1><p>National Instruments DAQMX and Flowmeters</p></p></header>
           <p>As an undergraduate research assistant, I calibrated variable-area flowmeters, or rotameters, against digital flowmeters. I used linear interpolation and Excel curve fitting to compare measurements across the specified flow rates. In the humidity experiment, I worked with Ananta Basnet to measure mixtures of humid and dry air.</p>
           <figure><a href="assets/images/lab-setup.webp" target="_blank" rel="noopener"><img src="assets/images/lab-setup.webp" alt="Laboratory setup for controlled humidity and flow measurements" width="1200" height="900" loading="lazy"></a><figcaption>The experimental setup documented in my laboratory report.</figcaption></figure>
           <h2>Acquiring and checking measurements</h2>
-          <p>I developed a Python-based NI-DAQmx system to record flow rates, relative humidity, and K-type thermocouple temperatures in a controlled-humidity chamber. I also used oscilloscopes and digital multimeters to check electrical signals and troubleshoot the instrumentation.</p>
-          <figure><a href="assets/images/lab-wiring.webp" target="_blank" rel="noopener"><img src="assets/images/lab-wiring.webp" alt="Wiring diagram from the laboratory report showing the data acquisition connections" width="1200" height="800" loading="lazy"></a><figcaption>The measurement wiring documented in the lab report.</figcaption></figure>
-          <p>Comparing the relative-humidity sensor reading with the ratio of humid-air flow to total airflow showed a difference of approximately 8%. The comparison helped identify a discrepancy between the two measurement approaches.</p>
+          <p>I developed a Python-based NI-DAQmx system to record flow rates, relative humidity, and K-type thermocouple temperatures in a controlled-humidity chamber.</p>
+          <figure><a href="assets/images/lab-wiring.webp" target="_blank" rel="noopener"><img src="assets/images/lab-wiring.webp" alt="Wiring diagram from the laboratory report showing the data acquisition connections" width="1200" height="800" loading="lazy"></a><figcaption>The measurement wiring documented in the lab report- AI generated</figcaption></figure>
+          <p>Compared and found a discrepancy of 8% in relative-humidity sensor reading with the ratio of humid-air flow to total airflow.</p>
           <p class="tools-used">Python · NI-DAQmx · Flowmeters · Thermocouples · Excel · Oscilloscope</p>
-          <div class="page-actions"><a href="assets/documents/research-lab-report.pdf" class="button" target="_blank" rel="noopener">Read the lab report</a><a class="text-link" href="#projects">Back to projects</a></div>
+          <div class="page-actions"><a class="text-link" href="#projects">Back to projects</a></div>
         </div>
       </section>
 
@@ -247,9 +252,9 @@
     <footer id="footer">
       <div class="container" id="contact" tabindex="-1">
         <p class="eyebrow">Contact</p>
-        <h2>Let’s get in touch.</h2>
+        <h2>Contact me at.</h2>
         <a class="contact-email" href="mailto:pratik.neupane@usm.edu">pratik.neupane@usm.edu</a>
-        <ul class="contact-links"><li><a href="tel:+16019131254">601-913-1254</a></li><li><a href="https://www.linkedin.com/in/pratik-neupane-17676b322/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/neupanepratik601" target="_blank" rel="noopener">GitHub</a></li></ul>
+        <ul class="contact-links"><li><a href="tel:+16019131254">601-913-1254</a></li><li><a href="https://www.linkedin.com/in/pratik-neupane-17676b322/" target="_blank" rel="noopener">LinkedIn</a></ul>
         <div class="credits"><span>© 2026 Pratik Neupane</span><span>Adapted from <a href="https://html5up.net/read-only" target="_blank" rel="noopener">Read Only by HTML5 UP</a></span></div>
       </div>
     </footer>
