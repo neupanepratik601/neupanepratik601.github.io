@@ -102,3 +102,6 @@ figcaption{font-size:.875rem;color:var(--muted);line-height:1.6;margin-top:.7rem
 @media(max-width:850px){#header .monogram img{width:2.8rem;height:2.8rem}}
 @media(min-width:851px) and (max-width:1024px){.container{width:calc(100% - 5rem)!important}}
 @media print{#header,.skip-link,#footer,.page-actions,.back-link{display:none!important}#wrapper{padding:0}.container{width:100%!important;max-width:none}#main>.page>.container{padding:0}body{font-size:11pt;color:#000}h1{font-size:28pt}.resume-section{break-inside:avoid}a{color:inherit;text-decoration:none}}
+.about-note {
+  grid-template-columns: 1fr;
+}
